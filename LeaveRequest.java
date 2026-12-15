@@ -3,8 +3,13 @@ public class LeaveRequest {
     Employee employee;
     int days;
     String reason;
-    String status;
-    public void LeaveRequest(int requestId, int days){
+    String status = "";
 
+    public LeaveRequest(int requestId, Employee employee, int days, String reason){
+        this.requestId = requestId;
+        this.employee = employee;
+        this.days = days;
+        this.reason = reason;
     }
 }
+
