@@ -15,7 +15,6 @@ public class Employee {
         System.out.println("휴가 신청 날짜 수:"+ usedLeave);
         if (usedLeave <= totalLeave && usedLeave >= 0) {
             System.out.println("휴가를 신청했습니다");
-            LeaveRequest = new(usedLeave);
         }
         else
             System.out.println("잔여 일수가 부족합니다");

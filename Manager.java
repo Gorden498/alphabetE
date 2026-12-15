@@ -7,7 +7,7 @@ public class Manager {
 
     }
     public Employee register(int id, String name) {
-        return new Employee(id, name);
+      //  return new Employee(id, name);
     }
     public void approve(){
 
